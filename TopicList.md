@@ -1,4 +1,3 @@
-Here is the complete **README.md** format, ready to copy into your C++ GitHub repository.
 
 # 🚀 Complete C++ Roadmap: Basic to Advanced
 
